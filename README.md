@@ -47,3 +47,7 @@ npm run build
 - React 18, Vite 4, Tailwind CSS 3
 - Web Speech API + Web Audio API (browser built-in)
 - Optional: Gemini API (`gemini-3.8-flash-tts` / `gemini-2.5-flash-preview-tts` for natural voice, `gemini-3.5-flash-lite` / `gemini-3.8-flash` for live Socratic tutoring)
+
+
+PS : try it out here. Here's the link. 
+https://anvay-voice-mentor.vercel.app/
