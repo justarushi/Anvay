@@ -1,0 +1,12 @@
+services:
+  anvay:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      # Optional: set VITE_GEMINI_KEY in your shell or .env to enable Gemini Voice & Live AI.
+      # Without any key, Anvay starts cleanly on port 3000 in Demo Mode.
+      - VITE_GEMINI_KEY=${VITE_GEMINI_KEY:-}
+    restart: unless-stopped
